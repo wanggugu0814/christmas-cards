@@ -1,0 +1,72 @@
+{
+  "title": "冬日圣诞市集 · 情侣照片银箔定制贺卡",
+  "description": "把合照做成高级银箔边框 3D 圣诞贺卡：细雪轻落、背景灯火闪烁，翻开读只写给 TA 的情书。",
+  "lang": "zh-CN",
+  "_theme": "velvet-red",
+  "_font": "zhimangxing",
+  "_bgm": "merry-christmas",
+  "_bgmAuto": true,
+  "_photoFrame": {
+    "title": "Merry Christmas",
+    "subtitle": "WINTER WITH YOU",
+    "foilColour": "silver"
+  },
+  "page": {
+    "hint": true,
+    "hintText": "点击卡片翻开读信 · 左右拖拽看背面银箔署名 · 戳戳热可可和圣诞树试试"
+  },
+  "image": "cover.jpg",
+  "alt": "冬日傍晚的圣诞市集，一对情侣手捧热可可相视而笑，身后是挂满暖色串灯的圣诞树与轻柔飘落的雪花。",
+  "name": "Winter With You",
+  "shape": "portrait",
+  "finish": "print",
+  "foil": {
+    "colour": "silver",
+    "on": "none",
+    "border": true
+  },
+  "paper": "white",
+  "message": "Merry Christmas, my love!\n\n想把这一刻的雪、热可可和市集灯火，\n都偷偷装进这张卡片里。\n\n谢谢你一直在我身边，\n往后的每个冬天也要一起过。\n-- 永远爱你的我",
+  "messageAt": 0.5,
+  "signature": ["Winter 2026", "With Love"],
+  "live": {
+    "glows": [
+      {
+        "at": [625, 290],
+        "r": 24,
+        "reach": 560,
+        "color": [1, 0.84, 0.52],
+        "kind": "steady",
+        "level": 0.65,
+        "rake": 0,
+        "halo": 0,
+        "emit": 0.85,
+        "emitBox": [510, 120, 250, 340],
+        "twinkle": 0.9,
+        "wash": 0.015
+      }
+    ],
+    "taps": [
+      {
+        "area": [470, 815, 115, 85],
+        "hearts": [470, 680]
+      },
+      {
+        "area": [625, 270, 105, 145],
+        "twinkle": [[628, 155], [600, 235], [658, 285], [585, 345], [665, 360]]
+      }
+    ],
+    "snow": {
+      "area": [30, 30, 854, 1220],
+      "count": 26,
+      "size": [0.45, 0.85],
+      "fall": [18, 38],
+      "lift": [0.01, 0.032]
+    },
+    "twinkles": {
+      "at": [[628, 155], [600, 235], [658, 285], [435, 290], [115, 290], [810, 275]],
+      "every": [1.8, 4.8],
+      "size": 0.042
+    }
+  }
+}

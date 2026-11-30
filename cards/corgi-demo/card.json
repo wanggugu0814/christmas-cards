@@ -1,0 +1,135 @@
+{
+  "title": "雪地圣诞柯基 · 真烫金高定互动贺卡",
+  "description": "普通照片一键升级真金箔花体圣诞卡：摸柯基抖耳朵摇圣诞帽冒爱心，背景灯火闪烁，翻开读龙藏行楷手写祝福。",
+  "lang": "zh-CN",
+  "_theme": "forest-gold",
+  "_font": "longcang",
+  "_bgm": "jingle-bells",
+  "_bgmAuto": true,
+  "_photoFrame": {
+    "title": "Merry Christmas",
+    "subtitle": "2026",
+    "foilColour": "gold"
+  },
+  "page": {
+    "hint": true,
+    "hintText": "摸一摸小柯基会抖耳朵冒爱心 · 点背景圣诞树闪星光 · 点击空白处翻开读信"
+  },
+  "image": "cover.jpg",
+  "alt": "冬日雪地里戴着红色针织围巾和小圣诞帽开心微笑的柯基犬，背景是温暖的圣诞树散景灯火，下方压印香槟金色 Merry Christmas 花体烫金字。",
+  "name": "Merry Corgi Christmas",
+  "shape": "portrait",
+  "finish": "print",
+  "paper": "cream",
+  "message": "Merry Christmas!\n\n圣诞小狗已把好运打包好啦，\n愿你新的一年开心无忧，\n被所有毛茸茸的快乐紧紧包围。\n\n圣诞快乐，万事胜意！\n-- 超爱你的小柯基",
+  "messageAt": 0.5,
+  "signature": ["Merry Christmas", "2026"],
+  "live": {
+    "glows": [
+      {
+        "at": [225, 310],
+        "r": 24,
+        "reach": 520,
+        "color": [1, 0.84, 0.48],
+        "kind": "steady",
+        "level": 0.72,
+        "rake": 0,
+        "halo": 0,
+        "emit": 0.95,
+        "emitBox": [30, 15, 360, 610],
+        "twinkle": 1,
+        "wash": 0.02
+      },
+      {
+        "at": [780, 310],
+        "r": 24,
+        "reach": 520,
+        "color": [1, 0.84, 0.48],
+        "kind": "steady",
+        "level": 0.72,
+        "rake": 0,
+        "halo": 0,
+        "emit": 0.95,
+        "emitBox": [620, 40, 280, 600],
+        "twinkle": 1,
+        "wash": 0.02
+      }
+    ],
+    "movers": {
+      "earL": {
+        "pivot": [375, 550],
+        "tip": [330, 455],
+        "width": 58,
+        "soft": 0.45,
+        "twitch": [14, 3.5, 8],
+        "react": "twitch",
+        "wind": 0.5
+      },
+      "earR": {
+        "pivot": [580, 550],
+        "tip": [635, 455],
+        "width": 58,
+        "soft": 0.45,
+        "twitch": [14, 4.2, 9],
+        "react": "twitch",
+        "wind": 0.5
+      },
+      "hat": {
+        "pivot": [478, 520],
+        "area": [478, 470, 92, 62],
+        "soft": 0.4,
+        "sway": [2.2, 0.22],
+        "react": "jiggle",
+        "kick": 10,
+        "wind": 0.8
+      },
+      "eyeL": {
+        "pivot": [424, 608],
+        "area": [424, 608, 22, 18],
+        "soft": 0.5,
+        "blink": [2.6, 5.8],
+        "react": "blink"
+      },
+      "eyeR": {
+        "pivot": [528, 608],
+        "area": [528, 608, 22, 18],
+        "soft": 0.5,
+        "blink": [2.6, 5.8],
+        "react": "blink"
+      }
+    },
+    "taps": [
+      {
+        "area": [478, 595, 155, 165],
+        "kick": ["earL", "earR", "hat", "eyeL", "eyeR"],
+        "hearts": [478, 415]
+      },
+      {
+        "area": [215, 290, 145, 210],
+        "twinkle": [[235, 130], [210, 270], [290, 345], [160, 420]],
+        "snow": [[185, 220], [275, 290], [150, 380]]
+      },
+      {
+        "area": [770, 290, 125, 200],
+        "twinkle": [[755, 145], [820, 260], [740, 370], [835, 430]],
+        "snow": [[760, 210], [835, 310]]
+      }
+    ],
+    "notice": [
+      { "area": [478, 560, 140, 110], "kick": ["earL", "earR"], "every": 2.4 }
+    ],
+    "greet": ["earL", "earR", "hat"],
+    "snow": {
+      "area": [20, 20, 874, 1060],
+      "count": 32,
+      "size": [0.5, 0.95],
+      "fall": [20, 42],
+      "lift": [0.012, 0.038]
+    },
+    "twinkles": {
+      "at": [[245, 140], [195, 310], [315, 380], [600, 285], [765, 175], [835, 330]],
+      "every": [1.5, 4.2],
+      "size": 0.048
+    }
+  }
+}

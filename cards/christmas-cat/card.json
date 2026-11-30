@@ -1,0 +1,187 @@
+{
+  "title": "红围巾小白猫 · 宠物高定互动圣诞贺卡",
+  "description": "把毛孩子画进会发光的圣诞油画里：摸摸猫头摇尾巴冒爱心，点灯笼亮烛火，摇松枝掉雪花。",
+  "lang": "zh-CN",
+  "_theme": "forest-gold",
+  "_font": "longcang",
+  "_bgm": "silent-night",
+  "_bgmAuto": true,
+  "page": {
+    "hint": true,
+    "hintText": "摸一摸小白猫会冒爱心 · 点灯笼、松枝和礼物有彩蛋 · 点击空白处翻开"
+  },
+  "image": "cover.jpg",
+  "alt": "厚涂油画风格的圣诞雪夜：戴着红围巾的毛绒小白猫坐在发光铜灯笼旁，左上角有弯月，右上角是积雪红果松枝，右下角有红丝带圣诞礼物盒。",
+  "name": "雪夜小红围巾",
+  "shape": "portrait",
+  "finish": "paint",
+  "relief": 3.5,
+  "foil": {
+    "colour": "gold",
+    "on": "colour",
+    "pick": [244, 196, 112],
+    "amount": 0.34,
+    "area": [112, 88, 195, 208]
+  },
+  "paper": "cream",
+  "message": "Merry Christmas!\n\n愿你被毛茸茸的温柔包围，\n每一天都像圣诞夜的灯笼一样暖洋洋。\n\n记得摸摸封面上的小猫哦！\n-- 你的专属圣诞小礼",
+  "messageAt": 0.5,
+  "signature": ["Made with love", "圣诞快乐"],
+  "inside": {
+    "left": [
+      { "from": [112, 88, 195, 208], "use": "lift", "at": [0.5, 0.44], "width": 0.24, "turn": 6 }
+    ]
+  },
+  "live": {
+    "glows": [
+      {
+        "at": [712, 745],
+        "r": 22,
+        "reach": 350,
+        "color": [1, 0.69, 0.34],
+        "kind": "flame",
+        "rake": 1.2,
+        "halo": 0.6,
+        "emit": 1,
+        "wash": 0.055,
+        "rays": 5,
+        "raysIdle": 0,
+        "rayLight": 0.55,
+        "glint": { "size": 0.036, "points": 0.25, "rest": 0.25 },
+        "tap": [712, 745, 86]
+      },
+      {
+        "at": [195, 195],
+        "r": 32,
+        "reach": 205,
+        "color": [1, 0.9, 0.62],
+        "kind": "breathe",
+        "rake": 0.35,
+        "halo": 0.14,
+        "emit": 0.45,
+        "wash": 0.015
+      }
+    ],
+    "movers": {
+      "tail": {
+        "pivot": [210, 865],
+        "tip": [65, 645],
+        "width": 78,
+        "soft": 0.42,
+        "sway": [3.8, 0.28],
+        "kick": 14,
+        "wind": 1
+      },
+      "earL": {
+        "pivot": [368, 465],
+        "tip": [352, 385],
+        "width": 34,
+        "soft": 0.5,
+        "twitch": [16, 4, 9],
+        "react": "twitch",
+        "wind": 0.4
+      },
+      "earR": {
+        "pivot": [510, 458],
+        "tip": [538, 378],
+        "width": 34,
+        "soft": 0.5,
+        "twitch": [14, 5, 11],
+        "react": "twitch",
+        "wind": 0.4
+      },
+      "eyeL": {
+        "pivot": [438, 535],
+        "area": [438, 535, 22, 18],
+        "soft": 0.5,
+        "blink": [2.8, 6.2],
+        "react": "blink"
+      },
+      "eyeR": {
+        "pivot": [512, 524],
+        "area": [512, 524, 18, 16],
+        "soft": 0.5,
+        "blink": [2.8, 6.2],
+        "react": "blink"
+      },
+      "scarf": {
+        "pivot": [320, 610],
+        "tip": [125, 515],
+        "width": 58,
+        "soft": 0.42,
+        "flutter": [5.5, 0.6, 205],
+        "react": "flutter",
+        "wind": 1
+      },
+      "flame": {
+        "pivot": [712, 775],
+        "area": [712, 738, 22, 42],
+        "soft": 0.45,
+        "flicker": 0.18,
+        "wind": 0.6
+      },
+      "branch": {
+        "pivot": [900, 140],
+        "area": [690, 210, 240, 220],
+        "soft": 0.35,
+        "sway": [0.8, 0.18],
+        "kick": 3,
+        "wind": 0.5
+      },
+      "moon": {
+        "pivot": [205, 195],
+        "area": [205, 195, 96, 102],
+        "cut": true,
+        "sway": [2.5, 0.1],
+        "kick": 7
+      },
+      "gift": {
+        "pivot": [735, 1215],
+        "area": [735, 1100, 145, 125],
+        "soft": 0.3,
+        "react": "jiggle",
+        "kick": 10
+      }
+    },
+    "taps": [
+      {
+        "area": [435, 575, 130, 165],
+        "kick": ["tail", "earL", "earR", "eyeL", "eyeR", "scarf"],
+        "hearts": [445, 410]
+      },
+      {
+        "area": [690, 210, 200, 175],
+        "kick": ["branch"],
+        "snow": [[540, 180], [640, 235], [750, 290], [835, 390]]
+      },
+      {
+        "area": [205, 195, 86, 92],
+        "kick": ["moon"],
+        "twinkle": [[135, 130], [280, 150], [240, 270]]
+      },
+      {
+        "area": [735, 1100, 130, 110],
+        "kick": ["gift"],
+        "sparkle": [[735, 1005], [660, 1050], [810, 1045]]
+      }
+    ],
+    "notice": [
+      { "area": [445, 520, 110, 95], "kick": ["earL", "earR"], "every": 2.4 }
+    ],
+    "greet": ["tail", "earL", "earR"],
+    "lifted": [
+      { "box": [112, 88, 195, 208], "lift": 0.007, "bob": 0.0025, "ride": "moon" }
+    ],
+    "snow": {
+      "area": [0, 0, 914, 1180],
+      "count": 28,
+      "size": [0.5, 0.95],
+      "fall": [20, 44],
+      "lift": [0.012, 0.04]
+    },
+    "shooting": {
+      "area": [60, 30, 480, 220],
+      "every": [7, 13]
+    }
+  }
+}

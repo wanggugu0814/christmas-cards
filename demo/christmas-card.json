@@ -1,0 +1,189 @@
+{
+  "title": "Merry Christmas 2026 - 互动圣诞贺卡演示",
+  "description": "一张可交互的 3D 圣诞夜油画贺卡：灯笼摇曳、金星闪耀、雪花飘落，点击卡片翻开阅读手写祝福。",
+  "lang": "zh-CN",
+  "page": {
+    "hint": true,
+    "hintText": "点击卡片空白处翻开 · 左右拖拽看背面 · 点一点金星、灯笼、树和礼物试试"
+  },
+  "image": "christmas-cover.jpg",
+  "alt": "厚涂油画风格的圣诞雪夜：深蓝夜空中挂着金色弯月，雪松圣诞树顶着发光金星，左下角雪地里燃着一盏暖色复古铜灯笼，右下角放着一红一绿两个蝴蝶结礼物盒。",
+  "name": "Winter Lantern & Star",
+  "shape": "portrait",
+  "finish": "paint",
+  "relief": 3.4,
+  "foil": {
+    "colour": "gold",
+    "on": "colour",
+    "pick": [240, 182, 96],
+    "amount": 0.36,
+    "area": [
+      [128, 132, 200, 212],
+      [502, 155, 144, 142]
+    ]
+  },
+  "paper": "cream",
+  "message": "Merry Christmas!\n\n愿这个冬夜的每一束微光，\n都照亮新一年的温暖与惊喜。\n\n圣诞快乐，平安喜乐！\n-- wanggugu",
+  "messageAt": 0.5,
+  "signature": ["Merry Christmas", "wanggugu"],
+  "inside": {
+    "left": [
+      { "from": [502, 155, 144, 142], "use": "lift", "at": [0.5, 0.45], "width": 0.22, "turn": -6 },
+      { "from": [128, 132, 200, 212], "use": "lift", "at": [0.28, 0.25], "width": 0.14, "turn": 8 }
+    ]
+  },
+  "live": {
+    "glows": [
+      {
+        "at": [205, 1005],
+        "r": 20,
+        "reach": 330,
+        "color": [1, 0.69, 0.34],
+        "kind": "flame",
+        "rake": 1.15,
+        "halo": 0.58,
+        "emit": 1,
+        "wash": 0.05,
+        "rays": 5,
+        "raysIdle": 0,
+        "rayLight": 0.55,
+        "glint": { "size": 0.036, "points": 0.25, "rest": 0.25 },
+        "tap": [205, 1005, 78]
+      },
+      {
+        "at": [573, 232],
+        "r": 28,
+        "reach": 380,
+        "color": [1, 0.84, 0.52],
+        "kind": "steady",
+        "level": 0.78,
+        "rake": 0.8,
+        "halo": 0.58,
+        "emit": 0.9,
+        "wash": 0.05,
+        "rays": 8,
+        "raysIdle": 0.14,
+        "rayLight": 0.85,
+        "flare": { "every": 7.5, "size": 0.9 },
+        "glint": { "size": 0.1, "points": 1, "rest": 0.15 },
+        "tap": [573, 232, 78],
+        "kick": ["star"]
+      },
+      {
+        "at": [215, 240],
+        "r": 34,
+        "reach": 210,
+        "color": [1, 0.9, 0.62],
+        "kind": "breathe",
+        "rake": 0.35,
+        "halo": 0.14,
+        "emit": 0.45,
+        "wash": 0.015
+      },
+      {
+        "at": [580, 650],
+        "r": 24,
+        "reach": 680,
+        "color": [1, 0.82, 0.46],
+        "kind": "steady",
+        "level": 0.72,
+        "rake": 0.2,
+        "halo": 0,
+        "emit": 1,
+        "emitBox": [350, 320, 480, 620],
+        "twinkle": 1,
+        "wash": 0.02
+      }
+    ],
+    "movers": {
+      "moon": {
+        "pivot": [225, 240],
+        "area": [225, 240, 102, 108],
+        "cut": true,
+        "sway": [2.5, 0.1],
+        "kick": 7
+      },
+      "star": {
+        "pivot": [573, 285],
+        "area": [573, 232, 72, 72],
+        "cut": true,
+        "sway": [1.8, 0.15],
+        "kick": 8
+      },
+      "flame": {
+        "pivot": [205, 1022],
+        "area": [205, 998, 22, 34],
+        "soft": 0.45,
+        "flicker": 0.18,
+        "wind": 0.6
+      },
+      "tree": {
+        "pivot": [580, 960],
+        "tip": [575, 360],
+        "width": 235,
+        "soft": 0.4,
+        "sway": [0.55, 0.16],
+        "kick": 2.5,
+        "wind": 0.4
+      },
+      "giftRed": {
+        "pivot": [586, 1142],
+        "area": [586, 1052, 96, 98],
+        "soft": 0.3,
+        "react": "jiggle",
+        "kick": 10
+      },
+      "giftGreen": {
+        "pivot": [765, 1135],
+        "area": [765, 1044, 96, 102],
+        "soft": 0.3,
+        "react": "jiggle",
+        "kick": 10
+      }
+    },
+    "taps": [
+      {
+        "area": [225, 240, 92, 95],
+        "kick": ["moon"],
+        "twinkle": [[155, 175], [305, 195], [260, 315]]
+      },
+      {
+        "area": [586, 1052, 84, 84],
+        "kick": ["giftRed"],
+        "sparkle": [[586, 985], [535, 1020], [635, 1010]]
+      },
+      {
+        "area": [765, 1044, 84, 86],
+        "kick": ["giftGreen"],
+        "sparkle": [[765, 975], [715, 1015], [815, 1005]]
+      },
+      {
+        "area": [575, 650, 165, 200],
+        "kick": ["tree"],
+        "snow": [[470, 520], [620, 480], [510, 660], [680, 620], [440, 790]],
+        "twinkle": [[525, 470], [635, 515], [518, 600], [670, 680], [512, 785]]
+      }
+    ],
+    "greet": ["moon", "star", "giftRed"],
+    "lifted": [
+      { "box": [128, 132, 200, 212], "lift": 0.007, "bob": 0.0025, "ride": "moon" },
+      { "box": [502, 155, 144, 142], "lift": 0.007, "bob": 0.002, "twinkle": true, "ride": "star" }
+    ],
+    "snow": {
+      "area": [0, 0, 914, 1180],
+      "count": 32,
+      "size": [0.55, 1.0],
+      "fall": [22, 46],
+      "lift": [0.012, 0.04]
+    },
+    "shooting": {
+      "area": [60, 40, 800, 300],
+      "every": [6, 12]
+    },
+    "twinkles": {
+      "at": [[525, 470], [635, 515], [518, 600], [670, 680], [512, 785], [715, 755]],
+      "every": [1.6, 4.5],
+      "size": 0.045
+    }
+  }
+}
